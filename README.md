@@ -15,3 +15,4 @@ A simple Retrieval-Augmented Generation (RAG) chatbot built with **LangChain** t
 2. Add your free **Google Gemini API Key** in the cell:
    ```python
    os.environ["GOOGLE_API_KEY"] = "ENTER API KEY"
+3. There is also sample company_policies.pdf available you can use to validate.
